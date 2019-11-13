@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2019-11-12T15:24:41 PST" name="Default suite" finished-at="2019-11-12T15:25:07 PST" duration-ms="26680">
+    <groups>
+    </groups>
+    <test started-at="2019-11-12T15:24:41 PST" name="Default test" finished-at="2019-11-12T15:25:07 PST" duration-ms="26680">
+      <class name="tests.LoginPageTest">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:tests.LoginPageTest@291b4bf5]" started-at="2019-11-12T15:24:41 PST" name="beforeTest" finished-at="2019-11-12T15:24:50 PST" duration-ms="9034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="signIn()[pri:0, instance:tests.LoginPageTest@291b4bf5]" started-at="2019-11-12T15:24:50 PST" name="signIn" finished-at="2019-11-12T15:25:05 PST" duration-ms="15496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signIn -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:tests.LoginPageTest@291b4bf5]" started-at="2019-11-12T15:25:05 PST" name="afterTest" finished-at="2019-11-12T15:25:07 PST" duration-ms="2127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- tests.LoginPageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

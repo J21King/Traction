@@ -1,4 +1,4 @@
-package tests;
+package pages;
 
 import static org.junit.Assert.assertTrue;
 
@@ -8,28 +8,28 @@ import org.openqa.selenium.support.FindBy;
 
 public class LoginPage extends PageObject {
 	
-	@FindBy(tagName = "input#username")
-	private WebElement username;
+	@FindBy(id = "username")
+	private WebElement usernameField;
 	
-	@FindBy(tagName = "pword")
-	private WebElement password;
+	@FindBy(id = "pword")
+	private WebElement passwordField;
 	
-	@FindBy(id="btn")
+	@FindBy(className = "btn--l")
     private WebElement submitButton;
 	
 	public LoginPage(WebDriver driver) {
 		super(driver);
-		assertTrue(username.isDisplayed() && password.isDisplayed());
+		assertTrue(usernameField.isDisplayed() && passwordField.isDisplayed());
 	}
 	
 	public void enterUsername(String name) {
-		this.username.clear();
-		this.username.sendKeys(name);
+		this.usernameField.clear();
+		this.usernameField.sendKeys(name);
 	}
 	
 	public void enterPassword(String pass) {
-		this.password.clear();
-		this.password.sendKeys(pass);
+		this.passwordField.clear();
+		this.passwordField.sendKeys(pass);
 	}
 	
 	public void submit() {

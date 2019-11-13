@@ -1,6 +1,8 @@
 package tests;
 
-import org.junit.Test;
+import org.testng.annotations.Test;
+
+import pages.LoginPage;
 
 public class LoginPageTest extends TestDriver {
 	
@@ -10,8 +12,10 @@ public class LoginPageTest extends TestDriver {
 		
 		LoginPage loginPage = new LoginPage(driver);
 		
-		loginPage.enterUsername("testname");
-		loginPage.enterPassword("password");
-		loginPage.submit();		
+		loginPage.enterUsername("qatractionguest+demo@gmail.com");
+		loginPage.enterPassword("temp0R@ry");
+		loginPage.submit();
+		
+		//assertTrue(login was successful)
 	}
 }
