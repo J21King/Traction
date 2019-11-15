@@ -13,7 +13,7 @@ public abstract class TestDriver {
 	
 	@BeforeClass
 	public static void setup() {
-		System.setProperty("webdriver.chrome.driver","C:\\cygwin64\\home\\Jef_K\\Traction\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", System.getProperty("user.dir") + "\\..\\chromedriver.exe");
 		driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
 	}
