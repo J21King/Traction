@@ -4,10 +4,10 @@ import org.testng.annotations.Test;
 
 import pages.LoginPage;
 
-public class LoginPageTest extends TestDriver {
+public class LoginTest extends TestDriver {
 	
 	@Test
-	public void signIn() {
+	public static void signIn() {
 		driver.get("https://dfeqa.tractionguest.ca/#/Login");
 		
 		LoginPage loginPage = new LoginPage(driver);

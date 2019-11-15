@@ -13,14 +13,9 @@ public abstract class TestDriver {
 	
 	@BeforeClass
 	public static void setup() {
-		System.setProperty("webdriver.chrome.driver","C:\\cygwin64\\home\\jeffrey.king\\eclipse-mc\\Traction\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver","C:\\cygwin64\\home\\Jef_K\\Traction\\chromedriver.exe");
 		driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
-	}
-	
-	@AfterTest
-	public void cleanup() {
-		driver.manage().deleteAllCookies();
 	}
 	
 	@AfterClass
