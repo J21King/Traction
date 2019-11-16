@@ -1,20 +1,27 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LocationsPage extends PageObject {
 	
 	@FindBy(xpath = "//button[contains(@lx-tooltip,'Add Location')]")
 	private WebElement addLocationButton;
 	
+	@FindBy(className = "layout-sidebar_primary")
+	protected WebElement locationsList;
+	
 	@FindBy(xpath = "//input[contains(@ng-model,'createDialog.name')]")
 	private WebElement inputLocationName;
 	
 	@FindBy(xpath = "//button[contains(@ng-click,'save()')]")
 	private WebElement submitLocation;
-	
+		
 	public LocationsPage(WebDriver driver) {
 		super(driver);
 	}
@@ -30,5 +37,20 @@ public class LocationsPage extends PageObject {
 	
 	public void addNewLocation() {
 		submitLocation.click();
+	}
+	
+	public void deleteLocation(WebElement location) {
+		Actions action = new Actions(driver);
+		action.moveToElement(location);
+		WebElement deleteButton = location.findElement(By.cssSelector("i[class*='mdi-delete']"));
+		action.moveToElement(deleteButton);
+		action.click().perform();
+		
+		driver.findElement(By.xpath("//button[contains(text(),'Delete')]")).click();
+	}
+	
+	public void isLocationListVisible() {
+		WebDriverWait wait = new WebDriverWait(driver, 10);
+		wait.until(ExpectedConditions.visibilityOf(locationsList));
 	}
 }

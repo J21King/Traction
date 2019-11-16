@@ -1,0 +1,26 @@
+Location Page Test Scenarios:
+	1. Adding a new location
+		a. Name field
+			-alphanumeric
+			-unicode
+			-ascii
+			-foreign language 
+		b. Type field
+			-lobby
+			-event
+			-gate
+	2. Adding a location that already exists
+		a. identical
+		b. same name, different type
+	3. Deleting a location
+	4. Editing a location
+	
+Invite Page Test Scenarios:
+	1. Inviting a new user
+	2. Inviting a user that already exists
+	3. Deleting a user
+	
+	
+*NOTES*
+-use ant to run tests in parallel
+-use spring

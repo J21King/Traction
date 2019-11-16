@@ -1,25 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results skipped="0" failed="0" ignored="0" total="3" passed="3">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2019-11-14T18:06:51 PST" name="Default suite" finished-at="2019-11-14T18:07:22 PST" duration-ms="30786">
+  <suite name="Traction Test Suite" duration-ms="54379" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:42:41 PST">
     <groups>
+      <group name="tests">
+        <method signature="AddLocationTest.addLocation()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="addLocation" class="tests.AddLocationTest"/>
+        <method signature="DeleteLocationTest.deleteLocation()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="deleteLocation" class="tests.DeleteLocationTest"/>
+      </group> <!-- tests -->
+      <group name="signIn">
+        <method signature="LoginTest.signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@3224f60b]" name="signIn" class="tests.LoginTest"/>
+      </group> <!-- signIn -->
     </groups>
-    <test started-at="2019-11-14T18:06:51 PST" name="Default test" finished-at="2019-11-14T18:07:22 PST" duration-ms="30786">
+    <test name="Location App Test" duration-ms="54379" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:42:41 PST">
+      <class name="tests.LoginTest">
+        <test-method status="PASS" signature="signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@3224f60b]" name="signIn" duration-ms="11496" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:41:58 PST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[qatractionguest+demo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[temp0R@ry1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signIn -->
+      </class> <!-- tests.LoginTest -->
       <class name="tests.AddLocationTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.AddLocationTest@291b4bf5]" started-at="2019-11-14T18:06:51 PST" name="setup" finished-at="2019-11-14T18:07:00 PST" duration-ms="8599" status="PASS">
+        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.AddLocationTest@63e2203c]" name="setup" is-config="true" duration-ms="16975" started-at="2019-11-15T21:41:58 PST" finished-at="2019-11-15T21:42:15 PST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[qatractionguest+demo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[temp0R@ry1]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addLocation()[pri:0, instance:tests.AddLocationTest@291b4bf5]" started-at="2019-11-14T18:07:00 PST" name="addLocation" finished-at="2019-11-14T18:07:19 PST" duration-ms="19842" status="PASS">
+        <test-method status="PASS" signature="addLocation()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="addLocation" duration-ms="10359" depends-on-groups="signIn" started-at="2019-11-15T21:42:15 PST" finished-at="2019-11-15T21:42:25 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addLocation -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.AddLocationTest@291b4bf5]" started-at="2019-11-14T18:07:19 PST" name="teardown" finished-at="2019-11-14T18:07:22 PST" duration-ms="2319" status="PASS">
+        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="teardown" is-config="true" duration-ms="610" started-at="2019-11-15T21:42:25 PST" finished-at="2019-11-15T21:42:26 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.AddLocationTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      <class name="tests.DeleteLocationTest">
+        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="setup" is-config="true" duration-ms="5863" started-at="2019-11-15T21:42:26 PST" finished-at="2019-11-15T21:42:32 PST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[qatractionguest+demo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[temp0R@ry1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="deleteLocation()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="deleteLocation" duration-ms="8176" depends-on-groups="signIn" started-at="2019-11-15T21:42:32 PST" finished-at="2019-11-15T21:42:40 PST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteLocation -->
+        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="teardown" is-config="true" duration-ms="868" started-at="2019-11-15T21:42:40 PST" finished-at="2019-11-15T21:42:41 PST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.DeleteLocationTest -->
+    </test> <!-- Location App Test -->
+  </suite> <!-- Traction Test Suite -->
 </testng-results>
