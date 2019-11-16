@@ -10,6 +10,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LocationsPage extends PageObject {
 	
+	WebDriverWait wait = new WebDriverWait(driver, 10);
+	
 	@FindBy(xpath = "//button[contains(@lx-tooltip,'Add Location')]")
 	private WebElement addLocationButton;
 	
@@ -24,6 +26,8 @@ public class LocationsPage extends PageObject {
 		
 	public LocationsPage(WebDriver driver) {
 		super(driver);
+		HomePage homePage = new HomePage(driver);
+		homePage.clickLocations();
 	}
 	
 	public void addLocation() {
@@ -39,18 +43,19 @@ public class LocationsPage extends PageObject {
 		submitLocation.click();
 	}
 	
-	public void deleteLocation(WebElement location) {
+	public void deleteLocation(WebElement location) throws InterruptedException {
 		Actions action = new Actions(driver);
 		action.moveToElement(location);
 		WebElement deleteButton = location.findElement(By.cssSelector("i[class*='mdi-delete']"));
 		action.moveToElement(deleteButton);
 		action.click().perform();
 		
-		driver.findElement(By.xpath("//button[contains(text(),'Delete')]")).click();
+		Thread.sleep(2000);
+		WebElement confirmDelete = driver.findElement(By.xpath("//button[contains(text(),'Delete')]"));
+		confirmDelete.click();
 	}
 	
 	public void isLocationListVisible() {
-		WebDriverWait wait = new WebDriverWait(driver, 10);
 		wait.until(ExpectedConditions.visibilityOf(locationsList));
 	}
 }

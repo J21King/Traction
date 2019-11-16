@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="0" ignored="0" total="3" passed="3">
+<testng-results skipped="0" failed="0" ignored="0" total="4" passed="4">
   <reporter-output>
   </reporter-output>
-  <suite name="Traction Test Suite" duration-ms="54379" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:42:41 PST">
+  <suite name="Traction Test Suite" duration-ms="117614" started-at="2019-11-16T03:30:20 PST" finished-at="2019-11-16T03:32:18 PST">
     <groups>
       <group name="tests">
-        <method signature="AddLocationTest.addLocation()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="addLocation" class="tests.AddLocationTest"/>
-        <method signature="DeleteLocationTest.deleteLocation()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="deleteLocation" class="tests.DeleteLocationTest"/>
+        <method signature="AddLocationTest.addLocation()[pri:0, instance:tests.AddLocationTest@1efed156]" name="addLocation" class="tests.AddLocationTest"/>
+        <method signature="DeleteLocationTest.deleteLocation()[pri:0, instance:tests.DeleteLocationTest@72b6cbcc]" name="deleteLocation" class="tests.DeleteLocationTest"/>
+        <method signature="EditLocationTest.editLocation()[pri:0, instance:tests.EditLocationTest@6737fd8f]" name="editLocation" class="tests.EditLocationTest"/>
       </group> <!-- tests -->
       <group name="signIn">
-        <method signature="LoginTest.signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@3224f60b]" name="signIn" class="tests.LoginTest"/>
+        <method signature="LoginTest.signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@63e2203c]" name="signIn" class="tests.LoginTest"/>
       </group> <!-- signIn -->
     </groups>
-    <test name="Location App Test" duration-ms="54379" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:42:41 PST">
+    <test name="Location App Test" duration-ms="117614" started-at="2019-11-16T03:30:20 PST" finished-at="2019-11-16T03:32:18 PST">
       <class name="tests.LoginTest">
-        <test-method status="PASS" signature="signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@3224f60b]" name="signIn" duration-ms="11496" started-at="2019-11-15T21:41:46 PST" finished-at="2019-11-15T21:41:58 PST">
+        <test-method status="PASS" signature="signIn(java.lang.String, java.lang.String)[pri:0, instance:tests.LoginTest@63e2203c]" name="signIn" duration-ms="24440" started-at="2019-11-16T03:30:20 PST" finished-at="2019-11-16T03:30:45 PST">
           <params>
             <param index="0">
               <value>
@@ -32,7 +33,7 @@
         </test-method> <!-- signIn -->
       </class> <!-- tests.LoginTest -->
       <class name="tests.AddLocationTest">
-        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.AddLocationTest@63e2203c]" name="setup" is-config="true" duration-ms="16975" started-at="2019-11-15T21:41:58 PST" finished-at="2019-11-15T21:42:15 PST">
+        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.AddLocationTest@1efed156]" name="setup" is-config="true" duration-ms="19441" started-at="2019-11-16T03:30:45 PST" finished-at="2019-11-16T03:31:04 PST">
           <params>
             <param index="0">
               <value>
@@ -48,17 +49,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method status="PASS" signature="addLocation()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="addLocation" duration-ms="10359" depends-on-groups="signIn" started-at="2019-11-15T21:42:15 PST" finished-at="2019-11-15T21:42:25 PST">
+        <test-method status="PASS" signature="addLocation()[pri:0, instance:tests.AddLocationTest@1efed156]" name="addLocation" duration-ms="10105" depends-on-groups="signIn" started-at="2019-11-16T03:31:04 PST" finished-at="2019-11-16T03:31:14 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addLocation -->
-        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.AddLocationTest@63e2203c]" name="teardown" is-config="true" duration-ms="610" started-at="2019-11-15T21:42:25 PST" finished-at="2019-11-15T21:42:26 PST">
+        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.AddLocationTest@1efed156]" name="teardown" is-config="true" duration-ms="742" started-at="2019-11-16T03:31:14 PST" finished-at="2019-11-16T03:31:15 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.AddLocationTest -->
       <class name="tests.DeleteLocationTest">
-        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="setup" is-config="true" duration-ms="5863" started-at="2019-11-15T21:42:26 PST" finished-at="2019-11-15T21:42:32 PST">
+        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.DeleteLocationTest@72b6cbcc]" name="setup" is-config="true" duration-ms="18727" started-at="2019-11-16T03:31:48 PST" finished-at="2019-11-16T03:32:07 PST">
           <params>
             <param index="0">
               <value>
@@ -74,15 +75,41 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method status="PASS" signature="deleteLocation()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="deleteLocation" duration-ms="8176" depends-on-groups="signIn" started-at="2019-11-15T21:42:32 PST" finished-at="2019-11-15T21:42:40 PST">
+        <test-method status="PASS" signature="deleteLocation()[pri:0, instance:tests.DeleteLocationTest@72b6cbcc]" name="deleteLocation" duration-ms="10591" depends-on-groups="signIn" started-at="2019-11-16T03:32:07 PST" finished-at="2019-11-16T03:32:17 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteLocation -->
-        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.DeleteLocationTest@1efed156]" name="teardown" is-config="true" duration-ms="868" started-at="2019-11-15T21:42:40 PST" finished-at="2019-11-15T21:42:41 PST">
+        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.DeleteLocationTest@72b6cbcc]" name="teardown" is-config="true" duration-ms="803" started-at="2019-11-16T03:32:17 PST" finished-at="2019-11-16T03:32:18 PST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.DeleteLocationTest -->
+      <class name="tests.EditLocationTest">
+        <test-method status="PASS" signature="setup(java.lang.String, java.lang.String)[pri:0, instance:tests.EditLocationTest@6737fd8f]" name="setup" is-config="true" duration-ms="19437" started-at="2019-11-16T03:31:15 PST" finished-at="2019-11-16T03:31:35 PST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[qatractionguest+demo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[temp0R@ry1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="editLocation()[pri:0, instance:tests.EditLocationTest@6737fd8f]" name="editLocation" duration-ms="12491" depends-on-groups="signIn" started-at="2019-11-16T03:31:35 PST" finished-at="2019-11-16T03:31:47 PST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editLocation -->
+        <test-method status="PASS" signature="teardown()[pri:0, instance:tests.EditLocationTest@6737fd8f]" name="teardown" is-config="true" duration-ms="789" started-at="2019-11-16T03:31:47 PST" finished-at="2019-11-16T03:31:48 PST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.EditLocationTest -->
     </test> <!-- Location App Test -->
   </suite> <!-- Traction Test Suite -->
 </testng-results>

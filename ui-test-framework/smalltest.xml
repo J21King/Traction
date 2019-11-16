@@ -5,9 +5,9 @@
 	<parameter name="password" value="temp0R@ry1" />
 	<test name="Location App Test">
 		<classes>
-			<class name="tests.DeleteLocationTest">
+			<class name="tests.EditLocationTest">
 				<methods>
-					<include name= "deleteLocation" />
+					<include name= "editLocation" />
 				</methods>
 			</class>
 		</classes>

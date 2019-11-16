@@ -20,6 +20,11 @@
 					<include name= "addLocation" />
 				</methods>
 			</class>
+			<class name="tests.EditLocationTest">
+				<methods>
+					<include name= "editLocation" />
+				</methods>
+			</class>
 			<class name="tests.DeleteLocationTest">
 				<methods>
 					<include name= "deleteLocation" />

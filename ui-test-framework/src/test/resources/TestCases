@@ -14,6 +14,8 @@ Location Page Test Scenarios:
 		b. same name, different type
 	3. Deleting a location
 	4. Editing a location
+		a. Edit and save
+		b. Edit and discard
 	
 Invite Page Test Scenarios:
 	1. Inviting a new user

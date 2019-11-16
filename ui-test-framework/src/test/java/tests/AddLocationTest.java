@@ -4,13 +4,9 @@ import java.util.List;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import net.bytebuddy.implementation.bytecode.Throw;
-import pages.HomePage;
 import pages.LocationDetailsPage;
 import pages.LocationsPage;
 
@@ -20,9 +16,6 @@ public class AddLocationTest extends TestDriver {
 	public void addLocation() {
 		boolean createdSuccessfully = false;
 		
-		HomePage homePage = new HomePage(driver);
-		homePage.clickLocations();
-	  
 		LocationsPage locationPage = new LocationsPage(driver);
 		locationPage.addLocation();
 	 

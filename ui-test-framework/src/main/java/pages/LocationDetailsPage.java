@@ -8,6 +8,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LocationDetailsPage extends PageObject {
 	
+	WebDriverWait wait = new WebDriverWait(driver, 10);
+
 	@FindBy(className = "mdi-arrow-left")
 	private WebElement backButton;
 	
@@ -20,6 +22,9 @@ public class LocationDetailsPage extends PageObject {
 	@FindBy(xpath = "//input[contains(@ng-model,'locationDetails.location_preference.address')]")
 	private WebElement addressInput;
 	
+	@FindBy(className = "notification__content")
+	private WebElement savedNotification;
+	
 	public LocationDetailsPage(WebDriver driver) {
 		super(driver);
 	}
@@ -29,8 +34,20 @@ public class LocationDetailsPage extends PageObject {
 	}
 	
 	public void clickSave() {
-		WebDriverWait wait = new WebDriverWait(driver, 10);
 		wait.until(ExpectedConditions.elementToBeClickable(saveButton));
 		saveButton.click();
+		wait.until(ExpectedConditions.visibilityOf(savedNotification));
+	}
+	
+	public void editUsername(String name) {
+		wait.until(ExpectedConditions.visibilityOf(nameInput));
+		this.nameInput.clear();
+		this.nameInput.sendKeys(name);
+	}
+	
+	public void editAddress(String address) {
+		wait.until(ExpectedConditions.visibilityOf(addressInput));
+		this.addressInput.clear();
+		this.addressInput.sendKeys(address);
 	}
 }

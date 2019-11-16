@@ -5,6 +5,11 @@
   <parameter name="username" value="qatractionguest+demo@gmail.com"/>
   <test thread-count="5" name="Location App Test(failed)">
     <classes>
+      <class name="tests.LoginTest">
+        <methods>
+          <include name="signIn"/>
+        </methods>
+      </class> <!-- tests.LoginTest -->
       <class name="tests.DeleteLocationTest">
         <methods>
           <include name="deleteLocation"/>
