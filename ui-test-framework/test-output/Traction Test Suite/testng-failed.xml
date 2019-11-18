@@ -10,13 +10,13 @@
           <include name="signIn"/>
         </methods>
       </class> <!-- tests.LoginTest -->
-      <class name="tests.DeleteLocationTest">
+      <class name="tests.AddLocationTest">
         <methods>
-          <include name="deleteLocation"/>
+          <include name="addLocation"/>
           <include name="setup"/>
           <include name="teardown"/>
         </methods>
-      </class> <!-- tests.DeleteLocationTest -->
+      </class> <!-- tests.AddLocationTest -->
     </classes>
   </test> <!-- Location App Test(failed) -->
 </suite> <!-- Failed suite [Traction Test Suite] -->

@@ -24,7 +24,7 @@
     <div class="top-banner-root">
       <span class="top-banner-title-font">Test results</span>
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -38,7 +38,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" class="navigator-link" panel-name="suite-Traction_Test_Suite">
-              <span class="suite-name border-passed">Traction Test Suite</span>
+              <span class="suite-name border-failed">Traction Test Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -91,7 +91,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">4 methods,   4 passed</span>
+                    <span class="method-stats">6 methods, 1 failed,   5 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Traction_Test_Suite" class="hide-methods failed suite-Traction_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-Traction_Test_Suite -->
+                      <a href="#" panel-name="suite-Traction_Test_Suite" class="show-methods failed suite-Traction_Test_Suite"> (show)</a> <!-- show-methods failed suite-Traction_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Traction_Test_Suite">
+                      <span>
+                        <img width="3%" src="failed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Traction_Test_Suite" title="tests.AddLocationTest" hash-for-method="addLocation">addLocation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Traction_Test_Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -102,7 +116,7 @@
                     <div class="method-list-content passed suite-Traction_Test_Suite">
                       <span>
                         <img width="3%" src="passed.png"/>
-                        <a href="#" class="method navigator-link" panel-name="suite-Traction_Test_Suite" title="tests.AddLocationTest" hash-for-method="addLocation">addLocation</a> <!-- method navigator-link -->
+                        <a href="#" class="method navigator-link" panel-name="suite-Traction_Test_Suite" title="tests.CreateInviteTest" hash-for-method="bulkGuestInvite">bulkGuestInvite</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -120,6 +134,11 @@
                         <a href="#" class="method navigator-link" panel-name="suite-Traction_Test_Suite" title="tests.LoginTest" hash-for-method="signIn(qatractionguest+demo@gmail.com, temp0R@ry1)">signIn(qatractionguest+demo@gmail.com, temp0R@ry1)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-Traction_Test_Suite" title="tests.CreateInviteTest" hash-for-method="singleGuestInvite">singleGuestInvite</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
                     </div> <!-- method-list-content passed suite-Traction_Test_Suite -->
                   </li>
                 </ul>
@@ -132,6 +151,48 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Traction_Test_Suite" class="panel Traction_Test_Suite">
+          <div class="suite-Traction_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.AddLocationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addLocation">
+                  </a> <!-- addLocation -->
+                  <span class="method-name">addLocation</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.mdi\-arrow\-left&quot;}
+  (Session info: chrome=78.0.3904.97)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
+System info: host: &apos;DESKTOP-K9HM5EJ&apos;, ip: &apos;192.168.0.10&apos;, os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_192&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 78.0.3904.97, chrome: {chromedriverVersion: 78.0.3904.70 (edb9c9f3de024..., userDataDir: C:\Users\Jef_K\AppData\Loca...}, goog:chromeOptions: {debuggerAddress: localhost:52260}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: XP, platformName: XP, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify}
+Session ID: 2cb98abbd983af31d27e1e2d97cf423e
+*** Element info: {Using=class name, value=mdi-arrow-left}
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByClassName(RemoteWebDriver.java:412)
+	at org.openqa.selenium.By$ByClassName.findElement(By.java:389)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at com.sun.proxy.$Proxy10.click(Unknown Source)
+	at pages.LocationDetailsPage.clickBack(LocationDetailsPage.java:33)
+	at tests.AddLocationTest.addLocation(AddLocationTest.java:26)
+	at java.util.ArrayList.forEach(ArrayList.java:1257)
+... Removed 31 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Traction_Test_Suite-class-failed -->
           <div class="suite-Traction_Test_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -143,6 +204,21 @@
                   <a name="editLocation">
                   </a> <!-- editLocation -->
                   <span class="method-name">editLocation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Traction_Test_Suite-class-passed -->
+          <div class="suite-Traction_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DeleteLocationTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteLocation">
+                  </a> <!-- deleteLocation -->
+                  <span class="method-name">deleteLocation</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -166,29 +242,21 @@
           <div class="suite-Traction_Test_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">tests.AddLocationTest</span>
+              <span class="class-name">tests.CreateInviteTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="addLocation">
-                  </a> <!-- addLocation -->
-                  <span class="method-name">addLocation</span>
+                  <a name="bulkGuestInvite">
+                  </a> <!-- bulkGuestInvite -->
+                  <span class="method-name">bulkGuestInvite</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Traction_Test_Suite-class-passed -->
-          <div class="suite-Traction_Test_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">tests.DeleteLocationTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="deleteLocation">
-                  </a> <!-- deleteLocation -->
-                  <span class="method-name">deleteLocation</span>
+                  <a name="singleGuestInvite">
+                  </a> <!-- singleGuestInvite -->
+                  <span class="method-name">singleGuestInvite</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -227,6 +295,12 @@
           &lt;include name=&quot;editLocation&quot;/&gt;
         &lt;/methods&gt;
       &lt;/class&gt; &lt;!-- tests.EditLocationTest --&gt;
+      &lt;class name=&quot;tests.CreateInviteTest&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;singleGuestInvite&quot;/&gt;
+          &lt;include name=&quot;bulkGuestInvite&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- tests.CreateInviteTest --&gt;
       &lt;class name=&quot;tests.DeleteLocationTest&quot;&gt;
         &lt;methods&gt;
           &lt;include name=&quot;deleteLocation&quot;/&gt;
@@ -245,7 +319,7 @@
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Location App Test (4 classes)</span>
+                <span class="test-name">Location App Test (5 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -271,11 +345,19 @@
                 <br/>
               </div> <!-- method-in-group -->
               <div class="method-in-group">
+                <span class="method-in-group-name">bulkGuestInvite</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
                 <span class="method-in-group-name">deleteLocation</span>
                 <br/>
               </div> <!-- method-in-group -->
               <div class="method-in-group">
                 <span class="method-in-group-name">editLocation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">singleGuestInvite</span>
                 <br/>
               </div> <!-- method-in-group -->
             </div> <!-- test-group -->
@@ -295,23 +377,31 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(4);
+data.addRows(6);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'signIn')
-data.setCell(0, 2, 'tests.LoginTest')
-data.setCell(0, 3, 24440);
+data.setCell(0, 1, 'addLocation')
+data.setCell(0, 2, 'tests.AddLocationTest')
+data.setCell(0, 3, 14763);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'editLocation')
-data.setCell(1, 2, 'tests.EditLocationTest')
-data.setCell(1, 3, 12491);
+data.setCell(1, 1, 'signIn')
+data.setCell(1, 2, 'tests.LoginTest')
+data.setCell(1, 3, 10722);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'deleteLocation')
-data.setCell(2, 2, 'tests.DeleteLocationTest')
-data.setCell(2, 3, 10591);
+data.setCell(2, 1, 'editLocation')
+data.setCell(2, 2, 'tests.EditLocationTest')
+data.setCell(2, 3, 10636);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'addLocation')
-data.setCell(3, 2, 'tests.AddLocationTest')
-data.setCell(3, 3, 10105);
+data.setCell(3, 1, 'singleGuestInvite')
+data.setCell(3, 2, 'tests.CreateInviteTest')
+data.setCell(3, 3, 10290);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'deleteLocation')
+data.setCell(4, 2, 'tests.DeleteLocationTest')
+data.setCell(4, 3, 8450);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'bulkGuestInvite')
+data.setCell(5, 2, 'tests.CreateInviteTest')
+data.setCell(5, 3, 2438);
 window.suiteTableData['Traction_Test_Suite']= { tableData: data, tableDiv: 'times-div-Traction_Test_Suite'}
 return data;
 }
@@ -352,45 +442,66 @@ return data;
               <div class="chronological-class-name">tests.AddLocationTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup(qatractionguest+demo@gmail.com, temp0R@ry1)</span>
-                <span class="method-start">24452 ms</span>
+                <span class="method-start">10728 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">addLocation</span>
-                <span class="method-start">43895 ms</span>
+                <span class="method-start">27959 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">54005 ms</span>
+                <span class="method-start">42722 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.EditLocationTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup(qatractionguest+demo@gmail.com, temp0R@ry1)</span>
-                <span class="method-start">54748 ms</span>
+                <span class="method-start">43354 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">editLocation</span>
-                <span class="method-start">74187 ms</span>
+                <span class="method-start">49710 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">86678 ms</span>
+                <span class="method-start">60346 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.CreateInviteTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup(qatractionguest+demo@gmail.com, temp0R@ry1)</span>
+                <span class="method-start">60970 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">singleGuestInvite</span>
+                <span class="method-start">66725 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">bulkGuestInvite</span>
+                <span class="method-start">77016 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">79455 ms</span>
               </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.DeleteLocationTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">setup(qatractionguest+demo@gmail.com, temp0R@ry1)</span>
-                <span class="method-start">87467 ms</span>
+                <span class="method-start">80073 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">deleteLocation</span>
-                <span class="method-start">106196 ms</span>
+                <span class="method-start">96836 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">116787 ms</span>
+                <span class="method-start">105286 ms</span>
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

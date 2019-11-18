@@ -25,6 +25,12 @@
 					<include name= "editLocation" />
 				</methods>
 			</class>
+			<class name="tests.CreateInviteTest">
+				<methods>
+					<include name= "singleGuestInvite" />
+					<include name= "bulkGuestInvite" />
+				</methods>
+			</class>
 			<class name="tests.DeleteLocationTest">
 				<methods>
 					<include name= "deleteLocation" />

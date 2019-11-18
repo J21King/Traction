@@ -55,6 +55,14 @@ public class LocationsPage extends PageObject {
 		confirmDelete.click();
 	}
 	
+	public void createInvite(WebElement location) throws InterruptedException {
+		Actions action = new Actions(driver);
+		action.moveToElement(location);
+		WebElement inviteButton = location.findElement(By.cssSelector("i[class*='mdi-account-plus']"));
+		action.moveToElement(inviteButton);
+		action.click().perform();
+	}
+	
 	public void isLocationListVisible() {
 		wait.until(ExpectedConditions.visibilityOf(locationsList));
 	}

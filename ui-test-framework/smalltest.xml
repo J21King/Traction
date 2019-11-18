@@ -5,9 +5,10 @@
 	<parameter name="password" value="temp0R@ry1" />
 	<test name="Location App Test">
 		<classes>
-			<class name="tests.EditLocationTest">
+			<class name="tests.CreateInviteTest">
 				<methods>
-					<include name= "editLocation" />
+					<include name= "singleGuestInvite" />
+					<include name= "bulkGuestInvite" />
 				</methods>
 			</class>
 		</classes>
