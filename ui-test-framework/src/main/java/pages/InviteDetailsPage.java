@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -19,6 +20,12 @@ public class InviteDetailsPage extends PageObject {
 	@FindBy(className = "mdi-upload")
 	private WebElement bulkInvite;
 	
+	@FindBy(className = "mdi-filter-variant")
+	private WebElement filter;
+	
+	@FindBy(xpath = "//button[text()='Filter']")
+	private WebElement filterButton;
+	
 	@FindBy(name = "guestEmail")
 	private WebElement guestEmail;
 	
@@ -36,7 +43,7 @@ public class InviteDetailsPage extends PageObject {
 	
 	@FindBy(xpath = "//button[contains(text(),'Upload')]")
 	private WebElement uploadButton;
-		
+	
 	public InviteDetailsPage(WebDriver driver) {
 		super(driver);
 	}
@@ -75,5 +82,11 @@ public class InviteDetailsPage extends PageObject {
 	
 	public void upload() {
 		uploadButton.click();
+	}
+	
+	public void updateFilter() {
+		wait.until(ExpectedConditions.invisibilityOfElementLocated(By.className("no-scroll-dialog-896CA939-1902-48FC-892E-FFBF7DF46BE9")));
+		filter.click();
+		filterButton.click();
 	}
 }

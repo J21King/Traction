@@ -1,22 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite guice-stage="DEVELOPMENT" name="Failed suite [Traction Test Suite]">
+<suite name="Failed suite [Traction Test Suite]" guice-stage="DEVELOPMENT">
   <parameter name="password" value="temp0R@ry1"/>
   <parameter name="username" value="qatractionguest+demo@gmail.com"/>
   <test thread-count="5" name="Location App Test(failed)">
     <classes>
-      <class name="tests.LoginTest">
+      <class name="tests.CreateInviteTest">
         <methods>
-          <include name="signIn"/>
-        </methods>
-      </class> <!-- tests.LoginTest -->
-      <class name="tests.AddLocationTest">
-        <methods>
-          <include name="addLocation"/>
+          <include name="bulkGuestInvite"/>
           <include name="setup"/>
           <include name="teardown"/>
         </methods>
-      </class> <!-- tests.AddLocationTest -->
+      </class> <!-- tests.CreateInviteTest -->
     </classes>
   </test> <!-- Location App Test(failed) -->
 </suite> <!-- Failed suite [Traction Test Suite] -->

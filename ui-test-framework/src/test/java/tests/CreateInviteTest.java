@@ -44,11 +44,10 @@ public class CreateInviteTest extends TestDriver {
 	public void bulkGuestInvite() throws InterruptedException {
 		InviteDetailsPage detailsPage = new InviteDetailsPage(driver);
 		detailsPage.createBulkInvite();
-		detailsPage.inputFile("C:\\cygwin64\\home\\Jef_K\\Traction\\ui-test-framework\\src\\test\\resources\\invited_guests_testfile.csv");
-		
+		detailsPage.inputFile(System.getProperty("user.dir") + "\\src\\test\\resources\\invited_guests_testfile.csv");
 		detailsPage.upload();
-				
-		Thread.sleep(2000);
+		
+		detailsPage.updateFilter();
 		List<WebElement> usernameList = driver.findElements(By.xpath("//a[contains(@class,'clean-link')][text()='bulk1 testuser' or text()='bulk2 testuser']"));
 		List<WebElement> emailList = driver.findElements(By.xpath("//div[contains(@class,'tc-guest-theme')][text()='bulk1user@hotmail.com' or text()='bulk2user@gmail.com']"));
 				
