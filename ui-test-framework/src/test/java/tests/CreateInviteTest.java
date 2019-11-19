@@ -5,21 +5,22 @@ import java.util.List;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.testng.Assert;
+import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
 import pages.InviteDetailsPage;
 import pages.LocationsPage;
 
 public class CreateInviteTest extends TestDriver {
-	
+	@Parameters({"lobbyname"})
 	@Test(groups = {"tests"})
-	public void singleGuestInvite() throws InterruptedException {
+	public void singleGuestInvite(String lobbyName) throws InterruptedException {
 		LocationsPage locationPage = new LocationsPage(driver);
 		
 		locationPage.isLocationListVisible();
 		List<WebElement> list = driver.findElements(By.xpath("//li[contains(@ng-repeat,'location in locations')]"));
 		for(WebElement location : list) {
-			if(location.findElement(By.cssSelector("div[class='truncate notranslate ng-binding']")).getText().equals("JK_Test_Edited")) {
+			if(location.findElement(By.cssSelector("div[class='truncate notranslate ng-binding']")).getText().equals(lobbyName + "_Edited")) {
 				locationPage.createInvite(location);
 				
 				InviteDetailsPage detailsPage = new InviteDetailsPage(driver);

@@ -1,14 +1,24 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="Traction Test Suite" verbose="1">
+<suite name="Traction Test Suite" verbose="2" parallel="tests">
 	<parameter name="username" value="qatractionguest+demo@gmail.com" />
 	<parameter name="password" value="temp0R@ry1" />
-	<test name="Location App Test">
+	<test name="Single Chrome Test">
+		<parameter name="browser" value="Chrome" />
 		<classes>
-			<class name="tests.CreateInviteTest">
+			<class name="tests.LoginTest">
 				<methods>
-					<include name= "singleGuestInvite" />
-					<include name= "bulkGuestInvite" />
+					<include name= "signIn" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Single Firefox Test">
+		<parameter name="browser" value="Firefox" />
+		<classes>
+			<class name="tests.LoginTest">
+				<methods>
+					<include name= "signIn" />
 				</methods>
 			</class>
 		</classes>

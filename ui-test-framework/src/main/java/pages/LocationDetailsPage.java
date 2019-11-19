@@ -30,6 +30,7 @@ public class LocationDetailsPage extends PageObject {
 	}
 	
 	public void clickBack() {
+		wait.until(ExpectedConditions.elementToBeClickable(backButton));
 		backButton.click();
 	}
 	
